@@ -2,6 +2,23 @@
 
 Track Polish border crossing wait times automatically and visualize trends over time.
 
+## 🍓 Quick Deployment to Raspberry Pi
+
+**One-command deployment with automatic reboot tolerance:**
+
+```bash
+./deploy_to_rpi.sh 192.168.0.101 pi
+```
+
+This sets up everything on your Raspberry Pi with systemd for production reliability.  
+See [RPI_DEPLOYMENT.md](RPI_DEPLOYMENT.md) for full details.
+
+---
+
+## 💻 Local Setup
+
+For running on your local machine (macOS or Linux):
+
 ## Quick Start
 
 ### 1. Set Up Virtual Environment & Install Dependencies
